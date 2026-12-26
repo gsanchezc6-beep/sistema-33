@@ -1,0 +1,10 @@
+# Archivos con secretos
+.pgpass
+pgpass.conf
+.env
+*.env
+*credenciales*
+
+# Copias de seguridad
+*.backup
+*.dump
