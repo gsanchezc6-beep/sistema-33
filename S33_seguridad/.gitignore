@@ -1,0 +1,7 @@
+# Nada con credenciales entra al repositorio
+.pgpass
+pgpass.conf
+*.env
+credenciales*
+*.backup
+*.dump
